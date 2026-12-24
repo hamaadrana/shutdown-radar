@@ -469,14 +469,14 @@
     "name": "Pipedream Workflows",
     "provider": "Pipedream",
     "kind": "service",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "match": [
       "m.pipedream.net"
     ],
     "replacement": null,
     "source": "https://status.pipedream.com",
     "checked": "2026-12-24",
-    "note": "It was due to close on 2027-03-31 but was ended early after a security incident. Pipedream Connect is not affected."
+    "note": "Offline since 2026-12-04 after a security incident, then ended early instead of on 2027-03-31. Pipedream Connect is not affected."
   },
   {
     "id": "openai-tts",
