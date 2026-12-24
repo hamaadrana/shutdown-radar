@@ -1,0 +1,20 @@
+name: Shutdown Radar
+description: Find AI models and services in your code that are about to shut down
+branding:
+  icon: radio
+  color: red
+inputs:
+  path:
+    description: Folder to scan
+    default: .
+  fail-within:
+    description: Fail the job if something stops within this many days
+    default: '30'
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        SCAN_PATH: ${{ inputs.path }}
+        FAIL_WITHIN: ${{ inputs.fail-within }}
+      run: node "$GITHUB_ACTION_PATH/bin/shutdown-radar.js" --github --fail-within "$FAIL_WITHIN" -- "$SCAN_PATH"

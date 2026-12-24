@@ -1,0 +1,5 @@
+models:
+  reviewer: claude-sonnet-4-5
+  search: gemini-3.5-flash-lite
+alerts:
+  url: https://api.opsgenie.com/v2/alerts

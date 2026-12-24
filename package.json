@@ -1,0 +1,17 @@
+{
+  "name": "shutdown-radar",
+  "version": "0.1.0",
+  "description": "Find AI models and services in your code that are about to shut down",
+  "type": "module",
+  "bin": { "shutdown-radar": "bin/shutdown-radar.js" },
+  "files": ["bin", "src", "data"],
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/shutdown-radar.js"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["deprecation", "sunset", "llm", "openai", "anthropic", "gemini", "cli", "github-action", "end-of-life"],
+  "author": "Hamad Ahmed Rana",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/hamaadrana/shutdown-radar.git" }
+}
